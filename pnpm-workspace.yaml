@@ -8,9 +8,11 @@ overrides:
   path-to-regexp: 6.3.0
   # Transitive dependencies with published fixes (pnpm audit)
   "picomatch@2": 2.3.2
-  "fast-uri@3": 3.1.8
+  "fast-uri@3": 3.1.9
   # @vercel/cli-config 0.3.0 pins zod 4.1.11 (memory exhaustion advisory); fixed from 4.6.6
   "zod@4": 4.6.7
+  # @mapbox/node-pre-gyp 2.0.3 (latest, via @vercel/nft) asks for tar ^7.4.0; the fixes exist only in 8.x
+  "tar@7": 8.0.2
   "ajv@8": 8.20.0
   "mdast-util-to-hast@13": 13.2.1
   "source-map-js@1": 1.2.2
